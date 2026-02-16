@@ -15,10 +15,12 @@ import { AgentsPage } from '@/pages/dashboard/agents'
 import { SettingsPage } from '@/pages/dashboard/settings'
 import { AdminPage } from '@/pages/dashboard/admin'
 import { AuditPage } from '@/pages/dashboard/audit'
+import { WorkspaceUsersPage } from '@/pages/dashboard/workspace-users'
 import { NotFoundPage } from '@/pages/errors/not-found'
 import { ServerErrorPage } from '@/pages/errors/server-error'
 import { PrivacyPage } from '@/pages/legal/privacy'
 import { TermsPage } from '@/pages/legal/terms'
+import { InvitePage } from '@/pages/invite'
 
 export const router = createBrowserRouter([
   { path: '/', element: <LandingPage /> },
@@ -26,6 +28,7 @@ export const router = createBrowserRouter([
   { path: '/signup', element: <SignupPage /> },
   { path: '/password-reset', element: <PasswordResetPage /> },
   { path: '/verify-email', element: <EmailVerificationPage /> },
+  { path: '/invite/:token', element: <InvitePage /> },
   {
     path: '/dashboard',
     element: <DashboardLayout />,
@@ -39,6 +42,7 @@ export const router = createBrowserRouter([
       { path: 'agents', element: <AgentsPage /> },
       { path: 'settings', element: <SettingsPage /> },
       { path: 'admin', element: <AdminPage /> },
+      { path: 'workspace-users', element: <WorkspaceUsersPage /> },
       { path: 'audit', element: <AuditPage /> },
     ],
   },

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { Users, BarChart3, ShieldCheck, ClipboardList, Settings } from 'lucide-react'
@@ -20,7 +21,9 @@ export function AdminPage() {
             <CardDescription>Invites, roles, permissions.</CardDescription>
           </CardHeader>
           <CardContent>
-            <Button variant="outline" size="sm">Manage users</Button>
+            <Button variant="outline" size="sm" asChild>
+              <Link to="/dashboard/workspace-users">Manage users</Link>
+            </Button>
           </CardContent>
         </Card>
         <Card>
@@ -59,7 +62,7 @@ export function AdminPage() {
         </CardHeader>
         <CardContent>
           <Button variant="outline" size="sm" asChild>
-            <a href="/dashboard/audit">View audit logs</a>
+            <Link to="/dashboard/audit">View audit logs</Link>
           </Button>
         </CardContent>
       </Card>
